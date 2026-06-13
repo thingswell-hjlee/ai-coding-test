@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>{{TITLE}}</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style type="text/css">
+    /* Reset */
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100% !important; height: 100% !important; }
+    a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+
+    /* Base Styles */
+    body {
+      font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', '맑은 고딕', sans-serif;
+      background-color: #f4f4f4;
+      color: #333333;
+    }
+
+    .email-wrapper {
+      width: 100%;
+      background-color: #f4f4f4;
+      padding: 20px 0;
+    }
+
+    .email-container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+      padding: 40px 30px;
+      text-align: center;
+    }
+
+    .header .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .header .tagline {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 40px 30px 30px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .hero h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1a237e;
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
+
+    .hero .subtitle {
+      font-size: 15px;
+      color: #666666;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* Content Section */
+    .content {
+      padding: 30px;
+    }
+
+    .content h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a237e;
+      margin: 30px 0 15px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e8eaf6;
+    }
+
+    .content h2:first-child {
+      margin-top: 0;
+    }
+
+    .content h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #333333;
+      margin: 20px 0 10px;
+    }
+
+    .content p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #444444;
+      margin: 0 0 15px;
+    }
+
+    .content ul {
+      padding-left: 20px;
+      margin: 0 0 15px;
+    }
+
+    .content li {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #444444;
+      margin-bottom: 5px;
+    }
+
+    /* Feature Card */
+    .feature-card {
+      background-color: #f8f9ff;
+      border: 1px solid #e8eaf6;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 15px 0;
+    }
+
+    .feature-card h4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a237e;
+      margin: 0 0 8px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #555555;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* CTA Button */
+    .cta-section {
+      text-align: center;
+      padding: 30px;
+      background-color: #f8f9ff;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 14px 36px;
+      background-color: #1a237e;
+      color: #ffffff !important;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      letter-spacing: -0.3px;
+    }
+
+    .cta-button:hover {
+      background-color: #283593;
+    }
+
+    .cta-description {
+      font-size: 13px;
+      color: #888888;
+      margin-top: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 30px;
+      text-align: center;
+      background-color: #fafafa;
+      border-top: 1px solid #eeeeee;
+    }
+
+    .footer .company-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: #333333;
+      margin-bottom: 8px;
+    }
+
+    .footer .company-info {
+      font-size: 12px;
+      color: #999999;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .footer .unsubscribe {
+      font-size: 11px;
+      color: #bbbbbb;
+      margin-top: 15px;
+    }
+
+    .footer .unsubscribe a {
+      color: #999999;
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media only screen and (max-width: 620px) {
+      .email-container {
+        width: 100% !important;
+        border-radius: 0;
+      }
+      .header {
+        padding: 30px 20px;
+      }
+      .hero {
+        padding: 30px 20px 25px;
+      }
+      .hero h1 {
+        font-size: 19px;
+      }
+      .content {
+        padding: 20px;
+      }
+      .content h2 {
+        font-size: 17px;
+      }
+      .cta-section {
+        padding: 25px 20px;
+      }
+      .cta-button {
+        padding: 12px 28px;
+        font-size: 14px;
+      }
+      .footer {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+      <tr>
+        <td align="center">
+          <div class="email-container">
+
+            <!-- Header -->
+            <div class="header">
+              <div class="logo">ThingsWell</div>
+              <p class="tagline">현장을 데이터로, 안전을 시스템으로</p>
+            </div>
+
+            <!-- Hero -->
+            <div class="hero">
+              <h1>{{TITLE}}</h1>
+              <p class="subtitle">{{SUBTITLE}}</p>
+            </div>
+
+            <!-- Content -->
+            <div class="content">
+              {{CONTENT}}
+            </div>
+
+            <!-- CTA -->
+            <div class="cta-section">
+              <a href="{{CTA_URL}}" class="cta-button">{{CTA_TEXT}}</a>
+              <p class="cta-description">{{CTA_DESCRIPTION}}</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+              <p class="company-name">싱스웰 (ThingsWell)</p>
+              <p class="company-info">
+                IoT · AI · 클라우드 기반 현장 안전관리 플랫폼<br>
+                문의: contact@thingswell.co.kr<br>
+                웹사이트: www.thingswell.co.kr
+              </p>
+              <p class="unsubscribe">
+                더 이상 뉴스레터를 받고 싶지 않으시면 <a href="{{UNSUBSCRIBE_URL}}">수신거부</a>를 클릭하세요.
+              </p>
+            </div>
+
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

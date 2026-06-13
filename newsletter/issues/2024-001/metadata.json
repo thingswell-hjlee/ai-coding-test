@@ -1,0 +1,21 @@
+{
+  "issue": "2024-001",
+  "title": "AI 시대, 현장을 데이터로 관리하는 앞서가는 대표의 선택",
+  "subtitle": "관리비용은 줄이고, 안전관리는 체계화합니다.",
+  "date": "2024-01-15",
+  "author": "싱스웰 마케팅팀",
+  "status": "ready",
+  "cta_text": "도입 상담 신청하기",
+  "cta_url": "https://thingswell.co.kr/contact",
+  "cta_description": "무료 현장 진단 및 맞춤 견적을 받아보세요.",
+  "target_audience": [
+    "제조업 대표",
+    "안전관리자",
+    "공공기관 담당자",
+    "장애인 작업장 운영기관",
+    "스마트상점 운영자"
+  ],
+  "build_date": "2024-01-14T00:00:00.000Z",
+  "output_file": "newsletter.html",
+  "template_used": "base-template.html"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "thingswell-newsletter",
+  "version": "1.0.0",
+  "description": "싱스웰 Stibee 뉴스레터 빌드 도구",
+  "scripts": {
+    "build": "node build.js",
+    "build:latest": "node build.js $(ls -d ../issues/*/ | sort -r | head -1 | xargs basename)",
+    "validate": "node validate.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "juice": "^10.0.0",
+    "marked": "^12.0.0"
+  },
+  "devDependencies": {
+    "html-validate": "^8.0.0"
+  }
+}
