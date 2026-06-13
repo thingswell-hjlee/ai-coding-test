@@ -1,0 +1,17 @@
+# Dependencies
+scripts/node_modules/
+
+# Environment
+.env
+.env.local
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
