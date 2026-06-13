@@ -21,224 +21,679 @@
     table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
     img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
     body { margin: 0; padding: 0; width: 100% !important; height: 100% !important; }
-    a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+    a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
 
+    /* Base */
     body {
-      font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-      background-color: #f4f4f4;
-      color: #333333;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', '맑은 고딕', Helvetica, Arial, sans-serif;
+      background-color: #f0f2f5;
+      color: #2d3748;
+      line-height: 1.6;
     }
-    .email-wrapper { width: 100%; background-color: #f4f4f4; padding: 20px 0; }
-    .email-container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+
+    .wrapper {
+      width: 100%;
+      background-color: #f0f2f5;
+      padding: 24px 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
 
     /* Header */
-    .header { background: linear-gradient(135deg, #1a237e 0%, #283593 100%); padding: 40px 30px; text-align: center; }
-    .header .logo { font-size: 24px; font-weight: 700; color: #ffffff; letter-spacing: -0.5px; margin-bottom: 8px; }
-    .header .tagline { font-size: 13px; color: rgba(255,255,255,0.8); margin: 0; }
+    .header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+      padding: 36px 32px;
+      text-align: center;
+    }
+
+    .brand {
+      font-size: 28px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.5px;
+      margin: 0 0 4px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: #94a3b8;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0;
+    }
 
     /* Hero */
-    .hero { padding: 40px 30px 30px; text-align: center; border-bottom: 1px solid #eee; }
-    .hero h1 { font-size: 22px; font-weight: 700; color: #1a237e; line-height: 1.4; margin: 0 0 12px; }
-    .hero .subtitle { font-size: 15px; color: #666666; line-height: 1.5; margin: 0; }
+    .hero {
+      padding: 40px 32px 32px;
+      text-align: center;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    }
 
-    /* Content */
-    .content { padding: 30px; }
-    .content h2 { font-size: 18px; font-weight: 700; color: #1a237e; margin: 30px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #e8eaf6; }
-    .content h2:first-child { margin-top: 0; }
-    .content h3 { font-size: 16px; font-weight: 600; color: #333333; margin: 20px 0 10px; }
-    .content p { font-size: 15px; line-height: 1.7; color: #444444; margin: 0 0 15px; }
-    .content ul { padding-left: 20px; margin: 0 0 15px; }
-    .content li { font-size: 14px; line-height: 1.8; color: #444444; margin-bottom: 5px; }
+    .hero-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      background-color: #dbeafe;
+      color: #1e40af;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.35;
+      margin: 0 0 14px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: #64748b;
+      line-height: 1.5;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    /* Section */
+    .section {
+      padding: 32px;
+    }
+
+    .section-alt {
+      padding: 32px;
+      background-color: #f8fafc;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 6px;
+      letter-spacing: -0.3px;
+    }
+
+    .section-line {
+      width: 40px;
+      height: 3px;
+      background-color: #2563eb;
+      border-radius: 2px;
+      margin: 0 0 20px;
+    }
+
+    .section p {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #475569;
+      margin: 0 0 14px;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
 
     /* Feature Card */
-    .feature-card { background-color: #f8f9ff; border: 1px solid #e8eaf6; border-radius: 8px; padding: 20px; margin: 15px 0; }
-    .feature-card h4 { font-size: 15px; font-weight: 600; color: #1a237e; margin: 0 0 8px; }
-    .feature-card p { font-size: 14px; color: #555555; margin: 0; line-height: 1.6; }
+    .feature-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 0 0 16px;
+    }
 
-    /* Table */
-    .comparison-table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 13px; }
-    .comparison-table th { background-color: #1a237e; color: #ffffff; padding: 10px 12px; text-align: left; font-weight: 600; }
-    .comparison-table td { padding: 10px 12px; border-bottom: 1px solid #eee; }
-    .comparison-table tr:nth-child(even) td { background-color: #f8f9ff; }
+    .section-alt .feature-card {
+      background-color: #ffffff;
+    }
 
-    /* Highlight */
-    .highlight-box { background-color: #e8eaf6; border-left: 4px solid #1a237e; padding: 15px 20px; margin: 20px 0; border-radius: 0 6px 6px 0; }
-    .highlight-box p { margin: 0; font-size: 14px; color: #333; line-height: 1.6; }
+    .feature-number {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 24px;
+      text-align: center;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 0 0 8px;
+      line-height: 1.3;
+    }
+
+    .feature-card p {
+      font-size: 13px;
+      color: #64748b;
+      line-height: 1.6;
+      margin: 0 0 10px;
+    }
+
+    .feature-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-card ul {
+      padding-left: 16px;
+      margin: 0;
+    }
+
+    .feature-card li {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.7;
+      margin-bottom: 3px;
+    }
+
+    /* Image Placeholder */
+    .image-placeholder {
+      background-color: #f1f5f9;
+      border: 2px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 32px 20px;
+      text-align: center;
+      margin: 16px 0;
+    }
+
+    .image-placeholder p {
+      font-size: 13px;
+      color: #94a3b8;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .comp-table th {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 11px 14px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .comp-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      color: #475569;
+    }
+
+    .comp-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comp-table tr:nth-child(even) td {
+      background-color: #f8fafc;
+    }
+
+    .comp-table .highlight {
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    /* Target List */
+    .target-item {
+      display: table;
+      width: 100%;
+      padding: 12px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .target-item:last-child {
+      border-bottom: none;
+    }
+
+    .target-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1e293b;
+      margin: 0 0 2px;
+    }
+
+    .target-desc {
+      font-size: 13px;
+      color: #64748b;
+      margin: 0;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border-left: 4px solid #2563eb;
+      border-radius: 0 8px 8px 0;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p {
+      font-size: 14px;
+      color: #1e40af;
+      line-height: 1.6;
+      margin: 0;
+      font-weight: 500;
+    }
 
     /* CTA */
-    .cta-section { text-align: center; padding: 30px; background-color: #f8f9ff; }
-    .cta-button { display: inline-block; padding: 14px 36px; background-color: #1a237e; color: #ffffff !important; font-size: 15px; font-weight: 600; text-decoration: none; border-radius: 6px; }
-    .cta-description { font-size: 13px; color: #888888; margin-top: 12px; }
+    .cta-section {
+      padding: 40px 32px;
+      text-align: center;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    }
+
+    .cta-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 8px;
+    }
+
+    .cta-desc {
+      font-size: 14px;
+      color: #64748b;
+      margin: 0 0 24px;
+      line-height: 1.5;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 16px 40px;
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #ffffff !important;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: -0.3px;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+
+    .cta-sub {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 14px;
+    }
+
+    /* Divider */
+    .divider {
+      height: 1px;
+      background-color: #e2e8f0;
+      margin: 0;
+    }
 
     /* Footer */
-    .footer { padding: 30px; text-align: center; background-color: #fafafa; border-top: 1px solid #eee; }
-    .footer .company-name { font-size: 14px; font-weight: 600; color: #333; margin-bottom: 8px; }
-    .footer .company-info { font-size: 12px; color: #999; line-height: 1.8; margin: 0; }
-    .footer .unsubscribe { font-size: 11px; color: #bbb; margin-top: 15px; }
-    .footer .unsubscribe a { color: #999; text-decoration: underline; }
+    .footer {
+      padding: 32px;
+      text-align: center;
+      background-color: #1e293b;
+    }
+
+    .footer-brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 2px;
+    }
+
+    .footer-brand-sub {
+      font-size: 11px;
+      color: #94a3b8;
+      letter-spacing: 1px;
+      margin: 0 0 16px;
+    }
+
+    .footer-info {
+      font-size: 12px;
+      color: #94a3b8;
+      line-height: 2;
+      margin: 0 0 16px;
+    }
+
+    .footer-info a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    .footer-divider {
+      height: 1px;
+      background-color: #334155;
+      margin: 16px 0;
+    }
+
+    .footer-unsub {
+      font-size: 11px;
+      color: #64748b;
+      margin: 0;
+    }
+
+    .footer-unsub a {
+      color: #94a3b8;
+      text-decoration: underline;
+    }
 
     /* Responsive */
     @media only screen and (max-width: 620px) {
-      .email-container { width: 100% !important; border-radius: 0; }
-      .header { padding: 30px 20px; }
-      .hero { padding: 30px 20px 25px; }
-      .hero h1 { font-size: 19px; }
-      .content { padding: 20px; }
-      .content h2 { font-size: 17px; }
-      .cta-section { padding: 25px 20px; }
-      .cta-button { padding: 12px 28px; font-size: 14px; }
-      .footer { padding: 25px 20px; }
-      .comparison-table { font-size: 12px; }
-      .comparison-table th, .comparison-table td { padding: 8px; }
+      .wrapper {
+        padding: 12px 0 !important;
+      }
+      .container {
+        width: 100% !important;
+        border-radius: 0 !important;
+      }
+      .header {
+        padding: 28px 20px !important;
+      }
+      .hero {
+        padding: 32px 20px 28px !important;
+      }
+      .hero h1 {
+        font-size: 20px !important;
+      }
+      .section, .section-alt {
+        padding: 24px 20px !important;
+      }
+      .section-title {
+        font-size: 16px !important;
+      }
+      .feature-card {
+        padding: 16px !important;
+      }
+      .cta-section {
+        padding: 32px 20px !important;
+      }
+      .cta-button {
+        padding: 14px 32px !important;
+        font-size: 14px !important;
+      }
+      .footer {
+        padding: 28px 20px !important;
+      }
+      .comp-table th, .comp-table td {
+        padding: 9px 10px !important;
+        font-size: 12px !important;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="email-wrapper">
+  <div class="wrapper">
     <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
       <tr>
         <td align="center">
-          <div class="email-container">
+          <div class="container">
 
-            <!-- Header -->
+            <!-- ═══════════════ HEADER ═══════════════ -->
             <div class="header">
-              <div class="logo">ThingsWell</div>
-              <p class="tagline">현장을 데이터로, 안전을 시스템으로</p>
+              <p class="brand">SafeGAI</p>
+              <p class="brand-sub">by TSWell · 주식회사 싱스웰</p>
             </div>
 
-            <!-- Hero -->
+            <!-- ═══════════════ HERO ═══════════════ -->
             <div class="hero">
+              <div class="hero-badge">AI 안전관리 솔루션</div>
               <h1>AI 시대, 현장을 데이터로 관리하는<br>앞서가는 대표의 선택</h1>
-              <p class="subtitle">관리비용은 줄이고, 안전관리는 체계화합니다.</p>
+              <p class="hero-subtitle">관리비용은 줄이고, 안전관리는 체계화합니다.</p>
             </div>
 
-            <!-- Content -->
-            <div class="content">
+            <!-- ═══════════════ HERO IMAGE ═══════════════ -->
+            <div class="section" style="padding-top: 0; padding-bottom: 16px;">
+              <div class="image-placeholder">
+                <p>[이미지 영역] 현장 AI CCTV 관제 대시보드 또는 시스템 구성도</p>
+              </div>
+            </div>
 
-              <h2>현장 관리, 아직 사람의 눈에만 의존하고 계신가요?</h2>
+            <div class="divider"></div>
 
+            <!-- ═══════════════ INTRO ═══════════════ -->
+            <div class="section">
+              <h2 class="section-title">현장 관리, 아직 사람의 눈에만 의존하고 계신가요?</h2>
+              <div class="section-line"></div>
               <p>제조 현장, 작업장, 상점의 안전과 운영은 매일 반복되는 과제입니다.</p>
               <p>CCTV를 설치해도 누군가 지켜보지 않으면 의미가 없고, 사고가 난 뒤에야 영상을 확인하는 일이 반복됩니다.</p>
-              <p><strong>싱스웰(ThingsWell)</strong>은 AI와 IoT 기술을 결합하여, 현장에서 일어나는 상황을 실시간으로 감지하고 즉시 대응할 수 있는 스마트 안전관리 시스템을 제공합니다.</p>
+              <p><strong>SafeGAI(세이프가이)</strong>는 AI와 IoT 기술을 결합하여, 현장에서 일어나는 상황을 실시간으로 감지하고 즉시 대응할 수 있는 스마트 안전관리 시스템입니다.</p>
+            </div>
 
-              <h2>싱스웰이 제안하는 6가지 핵심 솔루션</h2>
+            <div class="divider"></div>
+
+            <!-- ═══════════════ 6 SOLUTIONS ═══════════════ -->
+            <div class="section-alt">
+              <h2 class="section-title">6가지 핵심 솔루션</h2>
+              <div class="section-line"></div>
 
               <!-- Solution 1 -->
               <div class="feature-card">
-                <h4>1. AI CCTV – 보는 것을 넘어, 판단하는 카메라</h4>
-                <p>낙상·쓰러짐·장시간 미움직임을 자동 감지하고, 위험구역 침입과 안전장비 미착용을 판별합니다. 24시간 무인 감시 체계를 구축하며, 사고 발생 즉시 관리자에게 알림을 전송합니다.</p>
+                <div class="feature-number">1</div>
+                <h3>AI CCTV – 보는 것을 넘어, 판단하는 카메라</h3>
+                <ul>
+                  <li>낙상·쓰러짐·장시간 미움직임 자동 감지</li>
+                  <li>위험구역 침입, 안전장비 미착용 판별</li>
+                  <li>24시간 무인 감시 체계 구축</li>
+                  <li>사고 발생 즉시 관리자 알림 전송</li>
+                </ul>
+                <div class="image-placeholder">
+                  <p>[이미지 영역] AI CCTV 감지 화면 예시</p>
+                </div>
               </div>
 
               <!-- Solution 2 -->
               <div class="feature-card">
-                <h4>2. AI 운영단말기 – 현장의 두뇌 역할</h4>
-                <p>Edge AI 서버가 현장에서 직접 판단합니다. 네트워크 장애 시에도 독립 동작하며, 카메라 8대를 동시 분석하여 0.5초 이내에 이벤트를 감지합니다.</p>
+                <div class="feature-number">2</div>
+                <h3>AI 운영단말기 – 현장의 두뇌</h3>
+                <ul>
+                  <li>네트워크 장애 시에도 독립 동작</li>
+                  <li>카메라 8대 동시 실시간 분석</li>
+                  <li><strong>0.5초 이내</strong> 이벤트 감지</li>
+                  <li>현장 맞춤 AI 모델 자동 최적화</li>
+                </ul>
               </div>
 
               <!-- Solution 3 -->
               <div class="feature-card">
-                <h4>3. 통합제어기 – 모든 장비를 하나로</h4>
-                <p>카메라, 센서, 알람장치, 인터폰을 통합 관리합니다. 화재감지 접점 연동, 환경센서 데이터 수집, 위험등급별 알람 정책을 자동 적용합니다.</p>
+                <div class="feature-number">3</div>
+                <h3>통합제어기 – 모든 장비를 하나로</h3>
+                <ul>
+                  <li>카메라·센서·알람·인터폰 통합 관리</li>
+                  <li>화재감지 접점 연동 자동 알람</li>
+                  <li>환경센서(온도·습도·CO₂) 데이터 수집</li>
+                  <li>위험등급별 알람 정책 자동 적용</li>
+                </ul>
               </div>
 
               <!-- Solution 4 -->
               <div class="feature-card">
-                <h4>4. 양방향 인터폰 – 즉각적인 현장 소통</h4>
-                <p>위험 상황 발생 시 자동 음성 안내와 관제실-현장 간 실시간 통화가 가능합니다. 청각 제약 대상자를 위한 시각 알림도 연동됩니다.</p>
+                <div class="feature-number">4</div>
+                <h3>양방향 인터폰 – 즉각적인 현장 소통</h3>
+                <ul>
+                  <li>위험 감지 시 자동 음성 안내 방송</li>
+                  <li>관제실 ↔ 현장 양방향 실시간 통화</li>
+                  <li>비상 대피 안내 자동 방송</li>
+                  <li>청각 제약 대상자 시각 알림 연동</li>
+                </ul>
               </div>
 
               <!-- Solution 5 -->
               <div class="feature-card">
-                <h4>5. VMS 관제시스템 – 모든 것을 한눈에</h4>
-                <p>멀티 카메라 동시 모니터링, AI 이벤트 발생 시 자동 화면 전환, 이벤트 이력 검색 및 영상 즉시 재생, 안전 리포트 자동 생성을 제공합니다.</p>
+                <div class="feature-number">5</div>
+                <h3>VMS 관제시스템 – 모든 것을 한눈에</h3>
+                <ul>
+                  <li>멀티 카메라 동시 모니터링</li>
+                  <li>AI 이벤트 시 자동 화면 전환</li>
+                  <li>이벤트 이력 검색·영상 즉시 재생</li>
+                  <li>안전 리포트 자동 생성</li>
+                </ul>
+                <div class="image-placeholder">
+                  <p>[이미지 영역] VMS 관제시스템 화면 예시</p>
+                </div>
               </div>
 
               <!-- Solution 6 -->
               <div class="feature-card">
-                <h4>6. 스마트폰 원격관리 – 어디서든 현장 확인</h4>
-                <p>이벤트 발생 즉시 푸시 알림, 모바일 실시간 영상 확인, 복수 현장 통합 관리까지. 출장 중에도 현장 안전 상태를 놓치지 않습니다.</p>
+                <div class="feature-number">6</div>
+                <h3>스마트폰 원격관리 – 어디서든 현장 확인</h3>
+                <ul>
+                  <li>이벤트 발생 즉시 푸시 알림</li>
+                  <li>모바일 실시간 영상 확인</li>
+                  <li>이벤트 조치 상태 원격 업데이트</li>
+                  <li>복수 현장 통합 관리</li>
+                </ul>
               </div>
+            </div>
 
-              <h2>AWS 클라우드 연동 – 확장과 안정성의 기반</h2>
+            <!-- ═══════════════ CLOUD ═══════════════ -->
+            <div class="section">
+              <h2 class="section-title">AWS 클라우드 연동</h2>
+              <div class="section-line"></div>
 
               <div class="highlight-box">
-                <p>모든 이벤트 데이터는 AWS 클라우드에 안전하게 저장됩니다. 원본 영상은 현장에 보관하고, 이벤트 메타데이터만 전송하여 개인정보 보호와 보안을 동시에 충족합니다.</p>
+                <p>모든 이벤트 데이터는 AWS 클라우드에 안전하게 저장됩니다. 원본 영상은 현장에 보관하고, 메타데이터만 전송하여 개인정보 보호와 보안을 동시에 충족합니다.</p>
               </div>
 
-              <ul>
-                <li>AI 모델 버전 관리 및 원격 업데이트</li>
-                <li>다중 현장 데이터 통합 분석</li>
-                <li>장애 발생 시 자동 복구 및 재전송</li>
-                <li>향후 다중 시설 확장 용이</li>
-              </ul>
+              <div class="feature-card">
+                <ul>
+                  <li>AI 모델 버전 관리 및 원격 업데이트</li>
+                  <li>다중 현장 데이터 통합 분석</li>
+                  <li>장애 발생 시 자동 복구·재전송</li>
+                  <li>향후 다중 시설 확장 용이</li>
+                </ul>
+              </div>
 
-              <h2>도입 효과 – 숫자로 확인하세요</h2>
-
-              <table class="comparison-table">
-                <tr>
-                  <th>항목</th>
-                  <th>기존 방식</th>
-                  <th>싱스웰 도입 후</th>
-                </tr>
-                <tr>
-                  <td>사고 감지 시간</td>
-                  <td>수분 ~ 수시간</td>
-                  <td><strong>0.5초 이내</strong></td>
-                </tr>
-                <tr>
-                  <td>야간·주말 감시</td>
-                  <td>인력 배치 필요</td>
-                  <td><strong>24시간 자동 감시</strong></td>
-                </tr>
-                <tr>
-                  <td>월 관리 인력</td>
-                  <td>2~3명 상시 배치</td>
-                  <td><strong>원격 1명 관리</strong></td>
-                </tr>
-                <tr>
-                  <td>사고 이력 관리</td>
-                  <td>수기·엑셀 기록</td>
-                  <td><strong>자동 이력 저장</strong></td>
-                </tr>
-                <tr>
-                  <td>안전 보고서</td>
-                  <td>수동 작성 (월 1회)</td>
-                  <td><strong>자동 생성 (실시간)</strong></td>
-                </tr>
-              </table>
-
-              <h2>이런 현장에 적합합니다</h2>
-
-              <ul>
-                <li><strong>제조업</strong> – 공장 내 낙상·충돌·화재 위험 구역 관리</li>
-                <li><strong>장애인 직업재활시설</strong> – 취약 작업자 실시간 안전 모니터링</li>
-                <li><strong>공공기관</strong> – 안전관리 법규 준수 및 보고 체계 구축</li>
-                <li><strong>스마트상점</strong> – 무인 매장 운영 및 도난·안전 관리</li>
-                <li><strong>물류·창고</strong> – 야간 무인 감시 및 출입 관리</li>
-              </ul>
-
-              <h2>지금 도입 상담을 시작하세요</h2>
-
-              <p>현장 방문 진단부터 맞춤 설계, 설치, 운영까지 원스톱으로 지원합니다.</p>
-              <p>무료 현장 진단 신청 시, 귀사의 현장 환경에 맞는 최적 구성안을 제안드립니다.</p>
-
+              <div class="image-placeholder">
+                <p>[이미지 영역] 시스템 아키텍처 구성도 (Edge → Cloud)</p>
+              </div>
             </div>
 
-            <!-- CTA -->
+            <div class="divider"></div>
+
+            <!-- ═══════════════ COMPARISON TABLE ═══════════════ -->
+            <div class="section-alt">
+              <h2 class="section-title">도입 효과 – 숫자로 확인하세요</h2>
+              <div class="section-line"></div>
+
+              <div class="table-wrap">
+                <table class="comp-table" role="presentation">
+                  <tr>
+                    <th>항목</th>
+                    <th>기존 방식</th>
+                    <th>SafeGAI 도입 후</th>
+                  </tr>
+                  <tr>
+                    <td>사고 감지</td>
+                    <td>수분~수시간</td>
+                    <td class="highlight">0.5초 이내</td>
+                  </tr>
+                  <tr>
+                    <td>야간·주말</td>
+                    <td>인력 배치</td>
+                    <td class="highlight">24시간 자동</td>
+                  </tr>
+                  <tr>
+                    <td>관리 인력</td>
+                    <td>2~3명 배치</td>
+                    <td class="highlight">원격 1명</td>
+                  </tr>
+                  <tr>
+                    <td>이력 관리</td>
+                    <td>수기·엑셀</td>
+                    <td class="highlight">자동 저장</td>
+                  </tr>
+                  <tr>
+                    <td>보고서</td>
+                    <td>수동 (월 1회)</td>
+                    <td class="highlight">자동 (실시간)</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+
+            <!-- ═══════════════ TARGET CUSTOMERS ═══════════════ -->
+            <div class="section">
+              <h2 class="section-title">이런 현장에 적합합니다</h2>
+              <div class="section-line"></div>
+
+              <div class="target-item">
+                <p class="target-label">제조업</p>
+                <p class="target-desc">공장 내 낙상·충돌·화재 위험 구역 관리</p>
+              </div>
+              <div class="target-item">
+                <p class="target-label">장애인 직업재활시설</p>
+                <p class="target-desc">취약 작업자 실시간 안전 모니터링</p>
+              </div>
+              <div class="target-item">
+                <p class="target-label">공공기관</p>
+                <p class="target-desc">안전관리 법규 준수 및 보고 체계 구축</p>
+              </div>
+              <div class="target-item">
+                <p class="target-label">스마트상점</p>
+                <p class="target-desc">무인 매장 운영 및 도난·안전 관리</p>
+              </div>
+              <div class="target-item">
+                <p class="target-label">물류·창고</p>
+                <p class="target-desc">야간 무인 감시 및 출입 관리</p>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- ═══════════════ CTA ═══════════════ -->
             <div class="cta-section">
-              <a href="https://thingswell.co.kr/contact" class="cta-button">도입 상담 신청하기</a>
-              <p class="cta-description">무료 현장 진단 및 맞춤 견적을 받아보세요.</p>
+              <p class="cta-title">지금 도입 상담을 시작하세요</p>
+              <p class="cta-desc">현장 방문 진단부터 맞춤 설계, 설치, 운영까지<br>원스톱으로 지원합니다.</p>
+              <!--[if mso]>
+              <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.safegai.com" style="height:48px;v-text-anchor:middle;width:220px;" arcsize="17%" strokecolor="#2563eb" fillcolor="#2563eb">
+                <w:anchorlock/>
+                <center style="color:#ffffff;font-family:sans-serif;font-size:15px;font-weight:bold;">도입 상담 신청하기</center>
+              </v:roundrect>
+              <![endif]-->
+              <!--[if !mso]><!-->
+              <a href="https://www.safegai.com" class="cta-button" target="_blank">도입 상담 신청하기</a>
+              <!--<![endif]-->
+              <p class="cta-sub">무료 현장 진단 및 맞춤 견적을 받아보세요.</p>
             </div>
 
-            <!-- Footer -->
+            <!-- ═══════════════ FOOTER ═══════════════ -->
             <div class="footer">
-              <p class="company-name">싱스웰 (ThingsWell)</p>
-              <p class="company-info">
-                IoT · AI · 클라우드 기반 현장 안전관리 플랫폼<br>
-                문의: contact@thingswell.co.kr<br>
-                웹사이트: www.thingswell.co.kr
+              <p class="footer-brand">SafeGAI 세이프가이</p>
+              <p class="footer-brand-sub">TSWell · 주식회사 싱스웰</p>
+
+              <div class="footer-divider"></div>
+
+              <p class="footer-info">
+                ☎ 1833-7758<br>
+                ✉ <a href="mailto:contact@thingswell.co.kr">contact@thingswell.co.kr</a><br>
+                🌐 <a href="http://www.safegai.com" target="_blank">www.safegai.com</a>
               </p>
-              <p class="unsubscribe">
+
+              <div class="footer-divider"></div>
+
+              <p class="footer-unsub">
                 더 이상 뉴스레터를 받고 싶지 않으시면 <a href="%{unsubscribe_url}%">수신거부</a>를 클릭하세요.
               </p>
             </div>
